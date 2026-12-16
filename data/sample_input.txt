@@ -1,0 +1,1 @@
+python -m pca_tool.cli --data data/measurements.csv --components 2
